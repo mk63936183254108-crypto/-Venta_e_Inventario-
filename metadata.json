@@ -1,0 +1,6 @@
+{
+  "name": "Punto de Venta e Inventario - Bodega (Python)",
+  "description": "Sistema completo de punto de venta e inventario de una bodega en Python con archivos binarios de acceso directo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
